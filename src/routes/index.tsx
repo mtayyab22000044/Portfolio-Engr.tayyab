@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Reveal } from "@/components/Reveal";
 import cvAsset from "@/assets/cv.pdf.asset.json";
-import portrait from "@/assets/hero-portrait.jpg";
+import portraitAsset from "@/assets/tayyab-portrait.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -25,9 +25,9 @@ export const Route = createFileRoute("/")({
   component: Portfolio,
 });
 
-const WHATSAPP = "https://wa.me/923328711125";
+const WHATSAPP = "https://api.whatsapp.com/send?phone=923328711125";
 const EMAIL = "mtayyab22000044@gmail.com";
-const LINKEDIN = "https://linkedin.com/in/muhammad-tayyab-750193202";
+const LINKEDIN = "https://www.linkedin.com/in/muhammad-tayyab-750193202/";
 
 const skills = [
   {
@@ -161,11 +161,11 @@ function Portfolio() {
           <div className="relative">
             <div className="absolute -inset-3 rounded-sm border border-border" aria-hidden="true" />
             <img
-              src={portrait}
-              alt="Side profile portrait of Muhammad Tayyab, mechatronics engineer"
-              width={1024}
-              height={1280}
-              className="relative aspect-[4/5] w-full rounded-sm object-cover"
+              src={portraitAsset.url}
+              alt="Front profile portrait of Muhammad Tayyab, mechatronics engineer"
+              width={800}
+              height={800}
+              className="relative aspect-[4/5] w-full rounded-sm object-cover object-top"
             />
             <span className="label-mono absolute -bottom-8 right-0">BS Mechatronics — UET '26</span>
           </div>
