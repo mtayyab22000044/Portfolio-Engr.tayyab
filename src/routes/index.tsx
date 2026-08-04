@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "PLC & industrial automation, embedded systems and IoT projects by Muhammad Tayyab, UET Peshawar.",
+          "Digital portfolio of Muhammad Tayyab, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring.",
       },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
