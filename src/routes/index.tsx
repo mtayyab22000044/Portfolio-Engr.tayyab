@@ -132,7 +132,7 @@ function Portfolio() {
         <header className="grid-paper relative overflow-hidden border-b border-border">
           <div className="mx-auto grid max-w-5xl gap-12 px-6 py-20 sm:py-24 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
             <div>
-              <p className="label-mono">Peshawar, Pakistan — Open to work</p>
+              <p className="label-mono">PESHAWAR, PAKISTAN.</p>
               <h1 className="mt-6 text-5xl leading-[0.95] font-semibold text-ink sm:text-6xl">
                 Muhammad
                 <br />
