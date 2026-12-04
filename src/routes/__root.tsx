@@ -6,6 +6,7 @@ import {
   useRouter,
   HeadContent,
   Scripts,
+  type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 
@@ -34,7 +35,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -77,16 +78,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Muhammad Tayyab — Mechatronics & Automation Engineer" },
-      { name: "description", content: "Digital portfolio of Muhammad Tayyab, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring." },
+      { title: "Tayyab shakil — Mechatronics & Automation Engineer" },
+      { name: "description", content: "Digital portfolio of Tayyab shakil, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Muhammad Tayyab — Mechatronics & Automation Engineer" },
-      { property: "og:description", content: "Digital portfolio of Muhammad Tayyab, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring." },
+      { property: "og:title", content: "Tayyab shakil — Mechatronics & Automation Engineer" },
+      { property: "og:description", content: "Digital portfolio of Tayyab shakil, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Muhammad Tayyab — Mechatronics & Automation Engineer" },
-      { name: "twitter:description", content: "Digital portfolio of Muhammad Tayyab, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring." },
+      { name: "twitter:title", content: "Tayyab shakil — Mechatronics & Automation Engineer" },
+      { name: "twitter:description", content: "Digital portfolio of Tayyab shakil, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring." },
       { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/9c8c6120-6912-47ab-9b12-b126edee379c/id-preview-4720e8a1--8fa516fe-4b3e-4e6b-af68-2cb6db5588d0.lovable.app-1785847634595.png" },
       { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/9c8c6120-6912-47ab-9b12-b126edee379c/id-preview-4720e8a1--8fa516fe-4b3e-4e6b-af68-2cb6db5588d0.lovable.app-1785847634595.png" },
     ],

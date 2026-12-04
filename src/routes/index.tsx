@@ -7,17 +7,17 @@ import portraitAsset from "@/assets/tayyab-portrait.jpg.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Muhammad Tayyab — Mechatronics & Automation Engineer" },
+      { title: "Tayyab shakil — Mechatronics & Automation Engineer" },
       {
         name: "description",
         content:
-          "Digital portfolio of Muhammad Tayyab, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring.",
+          "Digital portfolio of Tayyab shakil, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring.",
       },
-      { property: "og:title", content: "Muhammad Tayyab — Mechatronics & Automation Engineer" },
+      { property: "og:title", content: "Tayyab shakil — Mechatronics & Automation Engineer" },
       {
         property: "og:description",
         content:
-          "Digital portfolio of Muhammad Tayyab, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring.",
+          "Digital portfolio of Tayyab shakil, Mechatronics Engineer from Peshawar specialising in PLC automation, embedded systems and IoT monitoring.",
       },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -134,9 +134,9 @@ function Portfolio() {
             <div>
               <p className="label-mono">PESHAWAR, PAKISTAN.</p>
               <h1 className="mt-6 text-5xl leading-[0.95] font-semibold text-ink sm:text-6xl">
-                Muhammad
-                <br />
                 Tayyab
+                <br />
+                shakil
               </h1>
               <p className="mt-6 max-w-xl font-display text-lg text-foreground sm:text-xl">
                 Mechatronics Engineer — PLC &amp; Industrial Automation, Embedded Systems, IoT
@@ -155,7 +155,7 @@ function Portfolio() {
                 </a>
                 <a
                   href={cvAsset.url}
-                  download="Muhammad-Tayyab-CV.pdf"
+                  download="Tayyab-shakil-CV.pdf"
                   className="inline-flex items-center rounded-md border border-border px-6 py-3 font-display text-sm tracking-wide text-foreground transition-colors hover:bg-secondary"
                 >
                   Download CV
@@ -170,7 +170,7 @@ function Portfolio() {
               />
               <img
                 src={portraitAsset.url}
-                alt="Front profile portrait of Muhammad Tayyab, mechatronics engineer"
+                alt="Front profile portrait of Tayyab shakil, mechatronics engineer"
                 width={800}
                 height={800}
                 className="relative aspect-[4/5] w-full rounded-md object-cover object-top"
@@ -378,7 +378,7 @@ function Portfolio() {
                 </a>
                 <a
                   href={cvAsset.url}
-                  download="Muhammad-Tayyab-CV.pdf"
+                  download="Tayyab-shakil-CV.pdf"
                   className="rounded-md bg-primary p-6 text-primary-foreground transition-transform hover:-translate-y-1"
                 >
                   <p className="font-mono text-xs tracking-[0.22em] uppercase opacity-80">
@@ -393,7 +393,7 @@ function Portfolio() {
 
         <footer className="border-t border-border">
           <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-6 py-8">
-            <p className="label-mono">Muhammad Tayyab — Mechatronics Engineer</p>
+            <p className="label-mono">Tayyab shakil — Mechatronics Engineer</p>
             <p className="label-mono">© 2567</p>
           </div>
         </footer>
